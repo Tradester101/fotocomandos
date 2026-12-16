@@ -2,31 +2,69 @@
 
 # Fotocomandos
 
-**Comandos tipo `/` que convierten una idea en un prompt completo para crear o editar fotos con IA.**
+**Comandos tipo `/` que convierten una idea en un prompt completo — para crear o editar fotos, o para pensar, escribir y vender mejor con IA.**
 
-[![Live](https://img.shields.io/badge/demo-fotocomandos.vercel.app-d84226?style=for-the-badge)](https://fotocomandos.vercel.app)
-![Vanilla](https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-171614?style=for-the-badge)
-![No backend](https://img.shields.io/badge/backend-ninguno-2f8f83?style=for-the-badge)
+[![Demo en vivo](https://img.shields.io/badge/demo-fotocomandos.vercel.app-d84226?style=for-the-badge&logo=vercel&logoColor=white)](https://fotocomandos.vercel.app)
+
+![HTML · CSS · JS](https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-171614?style=flat-square)
+![Sin backend](https://img.shields.io/badge/backend-ninguno-2f8f83?style=flat-square)
+![208 comandos](https://img.shields.io/badge/comandos-208-a8701c?style=flat-square)
+![Licencia MIT](https://img.shields.io/badge/licencia-MIT-8b8880?style=flat-square)
+
+**[→ Abrir fotocomandos.vercel.app](https://fotocomandos.vercel.app)**
 
 </div>
 
----
+<br>
 
 ## Qué es
 
-Una librería de **86 comandos** (`/showcase`, `/retoque`, `/quitarfondo`…) organizados en tres categorías. No son comandos reales de ningún chatbot: son plantillas de prompt que arman el texto completo por ti, listo para pegar en tu herramienta de generación o edición de imágenes con IA.
+Fotocomandos es una librería de prompts organizada como comandos de chat (`/showcase`, `/neon`, `/prompt-architect`…). No son comandos reales de ningún chatbot — son plantillas que arman el texto completo por ti: describes tu material una vez, eliges un comando, y copias el resultado listo para pegar donde lo necesites.
 
-| Categoría | Comandos | Para qué |
-|---|---|---|
-| **Producto & Marketing** | 50 | Fotografía publicitaria, escenarios, formatos de campaña |
-| **Retratos** | 18 | Edición de fotos de personas: fondo, iluminación, estilo |
-| **Edición general** | 18 | Restaurar, colorizar, corregir, limpiar cualquier foto |
+La página tiene **dos secciones** que se eligen con una pestaña arriba:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📷 Fotografía — 108 comandos
+
+Fotografía publicitaria, retratos, generación y edición de imágenes con IA.
+
+| Categoría | Comandos |
+|---|---|
+| Producto & Marketing | 56 |
+| Retratos | 18 |
+| Edición y formatos | 34 |
+
+</td>
+<td width="50%" valign="top">
+
+### 🗂️ Pensar y trabajar — 100 comandos
+
+Claridad, investigación, escritura, productividad, marketing, ventas, aprendizaje y automatización.
+
+| Categoría | Comandos |
+|---|---|
+| Claridad y pensamiento | 15 |
+| Investigación y síntesis | 15 |
+| Escritura y comunicación | 15 |
+| Productividad y ejecución | 15 |
+| Marketing y contenido | 15 |
+| Negocio y ventas | 10 |
+| Aprendizaje y decisiones | 10 |
+| Creatividad y automatización | 5 |
+
+</td>
+</tr>
+</table>
 
 ## Cómo se usa
 
-1. Describe el sujeto de tu foto una vez.
-2. Busca o filtra un comando (`/neon`, `/headshot`, `/upscale`…).
-3. Copia el prompt generado y pégalo junto a tu foto en tu herramienta de IA.
+1. Elige una sección (Fotografía o Pensar y trabajar).
+2. Describe tu material una vez — tu foto, o tu idea/texto/situación.
+3. Busca o filtra un comando (`/neon`, `/headshot`, `/prompt-architect`…).
+4. Copia el prompt generado y pégalo en tu herramienta de IA.
 
 ## Stack
 
@@ -44,6 +82,6 @@ open index.html
 
 <div align="center">
 
-[fotocomandos.vercel.app](https://fotocomandos.vercel.app)
+**[fotocomandos.vercel.app](https://fotocomandos.vercel.app)**
 
 </div>
