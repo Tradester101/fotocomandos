@@ -8,7 +8,7 @@
 
 ![HTML · CSS · JS](https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-171614?style=flat-square)
 ![Sin backend](https://img.shields.io/badge/backend-ninguno-2f8f83?style=flat-square)
-![208 comandos](https://img.shields.io/badge/comandos-208-a8701c?style=flat-square)
+![224 comandos](https://img.shields.io/badge/comandos-224-a8701c?style=flat-square)
 ![Licencia MIT](https://img.shields.io/badge/licencia-MIT-8b8880?style=flat-square)
 
 **[→ Abrir fotocomandos.vercel.app](https://fotocomandos.vercel.app)**
@@ -27,15 +27,15 @@ La página tiene **dos secciones** que se eligen con una pestaña arriba:
 <tr>
 <td width="50%" valign="top">
 
-### 📷 Fotografía — 108 comandos
+### 📷 Fotografía — 124 comandos
 
 Fotografía publicitaria, retratos, generación y edición de imágenes con IA.
 
 | Categoría | Comandos |
 |---|---|
 | Producto & Marketing | 56 |
-| Retratos | 18 |
-| Edición y formatos | 34 |
+| Retratos | 23 |
+| Edición y formatos | 45 |
 
 </td>
 <td width="50%" valign="top">
